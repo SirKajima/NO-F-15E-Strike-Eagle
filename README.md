@@ -46,4 +46,4 @@ Optional: Multi-Missile and the Aryx Weapon Pack. Their weapons show up in the l
 Everything is in `BepInEx\config\f15e.strikeeagle.systems.cfg`: animation toggles, g and AoA limits, transonic model, structure assist and the over-g failure.
 
 ## Credits
-The 3D model, textures and the Galm/Mobius liveries come from War Thunder and its community.
+The 3D model, textures and the Galm/Mobius liveries come from War Thunder and its community. Mod coded with Claude's Opus 5.5.
